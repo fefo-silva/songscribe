@@ -1,0 +1,18 @@
+# Arquivos de Sistema
+.DS_Store
+Thumbs.db
+
+# Backend (Laravel)
+web-songscribe-backend/vendor/
+web-songscribe-backend/.env
+web-songscribe-backend/storage/*.key
+web-songscribe-backend/storage/logs/
+
+# Frontend (Angular)
+web-songscribe-frontend/node_modules/
+web-songscribe-frontend/.angular/
+web-songscribe-frontend/dist/
+
+# Logs e Ambientes
+*.log
+.env

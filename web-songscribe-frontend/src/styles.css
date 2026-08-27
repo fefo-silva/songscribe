@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+    --color-peach-50: #fff7ed;
+    --color-peach-100: #ffedd5;
+    --color-peach-300: #fdba74;
+    --color-peach-500: #ffb38a;
+    --color-peach-600: #ff7e67;
+    --color-chocolate: #1a1513;
+}
